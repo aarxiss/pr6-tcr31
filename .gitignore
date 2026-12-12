@@ -1,0 +1,14 @@
+**/bin/
+**/obj/
+**/*.db
+**/*.db-shm
+**/*.db-wal
+.tools/
+.nuget/
+.dotnet-home/
+artifacts/
+screenshots/
+verification.txt
+*.pdf
+*.mp4
+*.srt
